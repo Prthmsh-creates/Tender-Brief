@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tender Brief</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <header class="appbar">
+    <div class="appbar-in">
+      <a class="brand" href="/" aria-label="Tender Brief, start page"><span class="brand-mark" aria-hidden="true"></span><span>Tender Brief</span></a>
+      <div class="appbar-actions">
+        <button type="button" id="privacy-more" class="btn quiet">Privacy</button>
+        <button type="button" id="clear-session" class="btn quiet danger" hidden>Clear session</button>
+      </div>
+    </div>
+  </header>
+  <main class="page">
+    <section id="head" aria-label="Tender"></section>
+    <nav id="tabs" class="tabs" aria-label="Sections"></nav>
+    <section id="filters" aria-label="Filters"></section>
+    <section id="view" tabindex="-1" aria-live="polite"></section>
+  </main>
+  <div id="scrim" class="scrim" hidden></div>
+  <aside id="drawer" class="drawer" aria-hidden="true" role="dialog" aria-label="Where this came from" tabindex="-1"></aside>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
